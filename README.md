@@ -4,7 +4,6 @@
 
 J'emmène un modèle jusqu'à la production : préparation des données, entraînement et évaluation, conteneurisation, déploiement et tests de charge.
 
-Master 2 Data Sécurité Informatique (DSI), ISFA Lyon · Master 1 Économétrie et statistiques · Licence MIASHS
 
 ## Projets
 
